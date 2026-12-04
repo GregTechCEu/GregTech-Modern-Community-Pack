@@ -346,6 +346,9 @@
 		}
 		{
 			dependencies: ["2001CB4968D3E0A2"]
+			icon: {
+				id: "minecraft:copper_ingot"
+			}
 			id: "45969FFBF88F4FBB"
 			rewards: [{
 				exclude_from_claim_all: true
