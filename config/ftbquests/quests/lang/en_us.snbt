@@ -202,6 +202,8 @@
 		"An excellent Iron-Copper hybrid vein."
 		""
 		"Chalcopyrite will play an integral role in the late game, when you're looking to get your hands on some Platinum Group Sludge."
+		""
+		"&7If you have trouble finding a vein with copper, Trial Chambers are in this version and offer an alternative solution.&r"
 	]
 	quest.03FBBA4A693011A8.quest_subtitle: "Source of Copper, Iron"
 	quest.03FBBA4A693011A8.title: "Pyrite"
@@ -3334,7 +3336,7 @@
 		""
 		"If the different ore names are &bconfusing&r, you can tell which elements an ore holds at a glance by reading the &dmolecular formula&r in its tooltip. Copper is &oCu&r, Tin is &oSn&r, Iron is &oFe&r, and you can consult a &3periodic table&r for the rest. It's time to brush up on your chemistry - you'll need it for &llater&r."
 		""
-		"This quest can be completed with &9either metal&r, so you can claim the metal you're missinng as the reward. Be sure to find a source of both soon, as a &a&ocertain&r&a Copper-Tin alloy&r will be needed to get through the &6Steam Age&r."
+		"This quest can be completed with &9either metal&r, so you can claim the metal you're missing as the reward. Be sure to find a source of both soon, as a &a&ocertain&r&a Copper-Tin alloy&r will be needed to get through the &6Steam Age&r."
 	]
 	quest.45969FFBF88F4FBB.quest_subtitle: "Gather more resources!"
 	quest.45969FFBF88F4FBB.title: "Onwards to the Age of Bronze!"

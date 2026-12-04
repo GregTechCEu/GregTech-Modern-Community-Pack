@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".git-blame-ignore-revs"
+hash = "7c2218258acf2f9b3695a4887d9d303e8ccac14600ad9e369b35e3bd4c1a707b"
+
+[[files]]
 file = "AI_POLICY.md"
 hash = "26e36ab96e9f0d7d38a3b1a4996b734d7eb55ce2ebfa3c704829cd67a740080a"
 
@@ -50,7 +54,7 @@ hash = "e7f37b6b4b3329475b1332dd6a5b957c2697361091455952d784d38e6d9a1d31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gtceu.snbt"
-hash = "902379cf6eeef0c3cf8192b9f36df79bb711a520d5bbd05b2c0c765f09289323"
+hash = "55e88fb09463e8b91c4582e52c80b79c77136735b707d8e3da60a1d87db2cc24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/heating_coils.snbt"
@@ -118,7 +122,7 @@ hash = "359d80a077318eb5251dea7273698edd992312418857b8dd01dbfbe273052e41"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "01e0d9462cbb49cc81a9dd3d7e4fd43e75a20535afe93175fc1bceb65d9b4f4c"
+hash = "95e6d6feeb97a0ec47cf4234d7de7eff1a8a9fc659680167ab4c56da19e64e02"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bronze_age.snbt"
@@ -154,7 +158,7 @@ hash = "1ab0b8af87b07a8567756ba401d3aaa58e7f8ec0b85d1b59720eb34fe3852a17"
 
 [[files]]
 file = "config/gtceu.yaml"
-hash = "5533b9de9259ba09d1d0a201897fbd272f03790bf05c082f0616069450cd2d6a"
+hash = "fafd08238880dd1f471cf452f9d50721d1436d9e4a7a399613bba44e05eabb05"
 
 [[files]]
 file = "config/inventoryprofilesnext/integrationHints/ae2.json"
