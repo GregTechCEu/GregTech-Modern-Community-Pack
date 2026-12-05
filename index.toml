@@ -1,14 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".git-blame-ignore-revs"
-hash = "7c2218258acf2f9b3695a4887d9d303e8ccac14600ad9e369b35e3bd4c1a707b"
-
-[[files]]
-file = "AI_POLICY.md"
-hash = "26e36ab96e9f0d7d38a3b1a4996b734d7eb55ce2ebfa3c704829cd67a740080a"
-
-[[files]]
 file = "LICENSE"
 hash = "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
 
@@ -330,23 +322,11 @@ hash = "ce1512055e0683e1202698e61aa3e863d1483473993e72c76bd2bd772558cb66"
 
 [[files]]
 file = "kubejs/client_scripts/jei/hidden_items.js"
-hash = "73353451898149d93867b70250c314430ac0e56eecc6b191a6cd6dd7df32a3dd"
+hash = "60aff533ae861640619f559374d477cc7d59b4d11d6f3d3102763b66a229e8c9"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "b826d259699effbe89976548dab28ba3ba1c1eb2410da17681cd66f57776a2f6"
-
-[[files]]
-file = "kubejs/config/client.properties"
-hash = "a3679ec0e0864a89fb4bfb989e3323fab8d9dc5c34b53cd82ea1299015f32b3f"
-
-[[files]]
-file = "kubejs/config/common.properties"
-hash = "5b4a36d769fdfef7318f6bb2736f00ff8539d6a5a0c7db75f4f20b521f5890da"
-
-[[files]]
-file = "kubejs/config/packicon.png"
-hash = "fe4ad89f75d94bdc48319efb0a746101056d2abfae3a090319931ca6895a9c0a"
+hash = "fed0fdaf833ede887bb147366821bebe13fb356580c8cf11a6d8c6d9f02e66ee"
 
 [[files]]
 file = "kubejs/server_scripts/appliedenergistics2/ae2.js"
@@ -378,7 +358,7 @@ hash = "e68a97b24aa63aa8290b9891b02af7499ccd7f9a1dc2ef2cc3d183d660c48177"
 
 [[files]]
 file = "kubejs/server_scripts/appliedenergistics2/extendedae2.js"
-hash = "06f30d1b8227ae938c3300af832fba855cee83cd01914dff154a7991c7fcfe71"
+hash = "e14582769797573646d593a0a919c2e9161eafff91c13d272f6e2446839f181e"
 
 [[files]]
 file = "kubejs/server_scripts/appliedenergistics2/inscriber.js"
@@ -490,19 +470,11 @@ hash = "270155b345d0c355c3f214f38ad3dde4382709d5e75459f0a57bfefc4fcb8a88"
 
 [[files]]
 file = "kubejs/server_scripts/tags/ae2.js"
-hash = "5c87d9314fd7b9e4c1b737b8742f01fc88fccebf7e777b3e67bbbd49b7be3d0a"
+hash = "8abf21459487f289c9d4c8662209910252b5bb48b10139edd45025d8842439d6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/blocks.js"
-hash = "31c7586e766caf9179be25a312d8c876fd066bee1e279295dba167308a2af7c0"
-
-[[files]]
-file = "kubejs/server_scripts/tags/gregtech.js"
-hash = "e586325a5342247db88d21d5f040540c26134ac9dd0c1f55bf0d79b2c8ae1585"
-
-[[files]]
-file = "kubejs/server_scripts/tags/items.js"
-hash = "a2d421c36c4f23ca9c86683abd6b1d19cf730eaae7af9bd4cef1be9947bfc2bb"
+hash = "183799f01e6e8c41c21c99fa65bfe93b93b3e0ec90b3e6a6b68458559652b3b4"
 
 [[files]]
 file = "kubejs/server_scripts/torchmaster.js"
@@ -896,7 +868,3 @@ metafile = true
 file = "mods/yeetusexperimentus.pw.toml"
 hash = "7c6f2e38a6932f846738747fd6cff3af239748a84e89350f6c967c8ac72a65d6"
 metafile = true
-
-[[files]]
-file = "update-gtceu-snapshot.sh"
-hash = "7df2c4f48dce2e25ad7e396cfa3c81e51566637d28b1635c861d1cb814b2ca55"

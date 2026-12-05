@@ -1,3 +1,8 @@
 .github/*
 serverpack/*
+.git*
+kubejs/config/*
+kubejs/README.txt
+*.sh
+AI_POLICY.md
 README.md
