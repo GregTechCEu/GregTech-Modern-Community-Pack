@@ -13,10 +13,7 @@ ItemEvents.modifyTooltips((event) => {
       "storagedrawers:compacting_half_drawers_3",
       "storagedrawers:fill_level_upgrade",
 
-      "extendedae:caner",
-      "ae2:inscriber",
-      "extendedae:ex_inscriber",
-      "extendedae:ingredient_buffer"
+      "ae2:inscriber"
     ],
     Text.red("Disabled in this modpack!").bold(true)
   );
