@@ -8,9 +8,9 @@ ServerEvents.recipes((event) => {
       "3x #c:plates/steel",
       "2x #c:plates/polyethylene",
       "4x #c:fine_wires/red_alloy",
-      "#gtceu:circuits/mv"
+      "#gtceu:circuits/lv"
     )
-    .itemOutputs("ae2:blank_pattern")
+    .itemOutputs("2x ae2:blank_pattern")
     .duration(200)
     .EUt(120);
 

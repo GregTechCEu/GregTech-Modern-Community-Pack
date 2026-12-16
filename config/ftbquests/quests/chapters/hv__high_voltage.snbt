@@ -271,11 +271,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: [
-				"6975F16F5B50F17F"
-				"16B735F9C391D260"
-				"4AFD3073C731A1E4"
-			]
+			dependencies: ["6975F16F5B50F17F"]
 			id: "26E8E5C163340E5A"
 			shape: "rsquare"
 			size: 0.66d
@@ -982,6 +978,33 @@
 			}]
 			x: 9.0d
 			y: -5.25d
+		}
+		{
+			dependencies: ["6958029B5514D4EC"]
+			id: "39E7997F3080250A"
+			shape: "square"
+			size: 0.75d
+			tasks: [{
+				id: "578F4D24289C544E"
+				item: { count: 1, id: "ae2:me_p2p_tunnel" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.25d
+		}
+		{
+			dependencies: ["39E7997F3080250A"]
+			id: "1722813F617DF39B"
+			invisible: true
+			shape: "rsquare"
+			size: 0.5d
+			tasks: [{
+				id: "40B572EB6B1D083E"
+				item: { components: { "ftbquests:missing_item": "mae2:pattern_p2p_tunnel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.25d
 		}
 	]
 }

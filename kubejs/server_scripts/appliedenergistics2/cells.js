@@ -52,6 +52,6 @@ ServerEvents.recipes((event) => {
     G: "ae2:quartz_glass",
     P: "#c:plates/ruby",
     W: "gtceu:simple_soc",
-    C: "#gtceu:circuits/ev",
+    C: "#gtceu:circuits/hv",
   });
 });

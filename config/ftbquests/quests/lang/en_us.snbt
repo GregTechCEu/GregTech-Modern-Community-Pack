@@ -1387,7 +1387,7 @@
 	]
 	quest.1BE779AF4487E3EB.title: "Ludicrous Ore Drilling"
 	quest.1C036BCB2C488CFF.quest_desc: [
-		"&aPatterns&r are used for AE2 autocrafting. Using &aPolyvinyl Chloride&r increases the yield by &64 times&r, and higher-tier plastics have even greater yields."
+		"&aPatterns&r are used for AE2 autocrafting. Using &aPolyvinyl Chloride&r &6doubles&r the yield, and higher-tier plastics have even greater yields."
 		""
 		"Don't get too excited, though - to really get into the automation side of AE2, you'll need to get some &dSilicon Ingots&r first."
 		""

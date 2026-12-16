@@ -141,7 +141,7 @@ ServerEvents.recipes((event) => {
   // P2P Tunnel
   event.remove({ id: "ae2:network/parts/tunnels_me" });
   event.shaped("2x ae2:me_p2p_tunnel", [" P ", "PEP", "PCP"], {
-    P: "#c:plates/tungsten_steel",
+    P: "#c:plates/blue_steel",
     E: "ae2:engineering_processor",
     C: "ae2:fluix_glass_cable",
   });
