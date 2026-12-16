@@ -6,6 +6,11 @@ Repository for the Modern fork of the GregTech Community Modpack - a minecraft m
 
 The modpack is available on [Curseforge](https://legacy.curseforge.com/minecraft/modpacks/gregtech-community-pack-modern).
 
+## Contributing
+
+We use [Prettier](https://prettier.io) to format our code. After making any changes to kubejs scripts, please make sure to install and run it with:
+`prettier . --write`
+
 ## Building
 
 [packwiz](https://packwiz.infra.link/) will allow you to build either a server or client pack.

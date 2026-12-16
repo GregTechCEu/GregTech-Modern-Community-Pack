@@ -1,0 +1,28 @@
+name: Formatting Check
+
+on:
+  push:
+    branches: ["main", "1.21"]
+    paths: ["kubejs/**", "kubejs/**"]
+  pull_request:
+    paths: ["**"]
+
+concurrency:
+  group: formatting-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  formatting:
+    name: Formatting
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+      - name: Setup node
+        uses: actions/setup-node@v7
+      - name: Install Prettier
+        run: npm install prettier@3.10.3
+      - name: Check formatting
+        run: npx prettier . --check

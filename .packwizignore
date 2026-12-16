@@ -6,3 +6,5 @@ kubejs/README.txt
 *.sh
 AI_POLICY.md
 README.md
+.prettierignore
+.prettierrc
