@@ -13,24 +13,30 @@ ItemEvents.modifyTooltips((event) => {
       "storagedrawers:compacting_half_drawers_3",
       "storagedrawers:fill_level_upgrade",
 
-      "ae2:inscriber"
+      "ae2:inscriber",
     ],
-    Text.red("Disabled in this modpack!").bold(true)
+    Text.red("Disabled in this modpack!").bold(true),
   );
 
   event.add("gtceu:greenhouse", Text.gray("Two green thumbs up!"));
   event.add(
     "gtceu:construction_core",
-    Text.gray("Offers cheaper recipes for building blocks!")
+    Text.gray("Offers cheaper recipes for building blocks!"),
   );
   event.add(
     "gtceu:construction_core",
-    Text.darkGray("Requires Construction Foam to operate.")
+    Text.darkGray("Requires Construction Foam to operate."),
   );
 
   event.add("ae2:controller", Text.gray("Channels are §cdisabled§7."));
 
-  event.add("extendedae:fishbig", Text.gray("Congratulations! You won Minecraft."));
+  event.add(
+    "extendedae:fishbig",
+    Text.gray("Congratulations! You won Minecraft."),
+  );
 
-  event.add("storagedrawers:personal_key_ftb", Text.gray("Craft me with a regular personal key in a crafting grid."));
+  event.add(
+    "storagedrawers:personal_key_ftb",
+    Text.gray("Craft me with a regular personal key in a crafting grid."),
+  );
 });

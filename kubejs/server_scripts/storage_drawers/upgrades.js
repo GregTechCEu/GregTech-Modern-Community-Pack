@@ -9,9 +9,9 @@ ServerEvents.recipes((event) => {
       { id: "storagedrawers:shroud_key" },
       { id: "storagedrawers:keybutton_conscealment" },
       { id: "storagedrawers:keybutton_drawer" },
-      { id: "storagedrawers:keybutton_quantify" }
-    ], 
-    mod: "storagedrawers" 
+      { id: "storagedrawers:keybutton_quantify" },
+    ],
+    mod: "storagedrawers",
   });
 
   event.remove({ mod: "gtstoragedrawers" });
@@ -27,7 +27,7 @@ ServerEvents.recipes((event) => {
     .itemInputs(
       "2x #c:screws/iron",
       "gtceu:lv_electric_piston",
-      "#minecraft:planks"
+      "#minecraft:planks",
     )
     .itemOutputs("storagedrawers:upgrade_template")
     .duration(60)
@@ -42,21 +42,25 @@ ServerEvents.recipes((event) => {
   // Storage Upgrades lvl 2+
   // rod material, plate material, upgrade name
   const upgrades = [
-    {rod_mat: "bronze", plate_mat: "copper", upgrade: "copper"},
-    {rod_mat: "steel", plate_mat: "wrought_iron", upgrade: "iron"},
-    {rod_mat: "gold", plate_mat: "rose_gold", upgrade: "gold"},
-    {rod_mat: "aluminium", plate_mat: "emerald", upgrade: "emerald"},
-    {rod_mat: "aluminium", plate_mat: "olivine", upgrade: "emerald"},
-    {rod_mat: "stainless_steel", plate_mat: "diamond", upgrade: "diamond"},
-    {rod_mat: "titanium", plate_mat: "black_steel", upgrade: "netherite"},
+    { rod_mat: "bronze", plate_mat: "copper", upgrade: "copper" },
+    { rod_mat: "steel", plate_mat: "wrought_iron", upgrade: "iron" },
+    { rod_mat: "gold", plate_mat: "rose_gold", upgrade: "gold" },
+    { rod_mat: "aluminium", plate_mat: "emerald", upgrade: "emerald" },
+    { rod_mat: "aluminium", plate_mat: "olivine", upgrade: "emerald" },
+    { rod_mat: "stainless_steel", plate_mat: "diamond", upgrade: "diamond" },
+    { rod_mat: "titanium", plate_mat: "black_steel", upgrade: "netherite" },
   ];
 
   upgrades.forEach((e) => {
-    event.shaped(`storagedrawers:${e.upgrade}_storage_upgrade`, ["S S", "PTP", "S S"], {
-      S: `#c:rods/${e.rod_mat}`,
-      P: `#c:plates/${e.plate_mat}`,
-      T: "storagedrawers:upgrade_template",
-    });
+    event.shaped(
+      `storagedrawers:${e.upgrade}_storage_upgrade`,
+      ["S S", "PTP", "S S"],
+      {
+        S: `#c:rods/${e.rod_mat}`,
+        P: `#c:plates/${e.plate_mat}`,
+        T: "storagedrawers:upgrade_template",
+      },
+    );
   });
 
   // Storage Downgrade
@@ -74,16 +78,16 @@ ServerEvents.recipes((event) => {
   // Illumination Upgrade
   event.shaped("storagedrawers:illumination_upgrade", ["GTG"], {
     G: "minecraft:glowstone",
-    T: "storagedrawers:upgrade_template"
+    T: "storagedrawers:upgrade_template",
   });
 
   // Balance Upgrade
   event.shaped("storagedrawers:balance_fill_upgrade", ["P P", "CTC"], {
     P: "gtceu:tin_small_item_pipe",
     C: "gtceu:lv_conveyor_module",
-    T: "storagedrawers:upgrade_template"
+    T: "storagedrawers:upgrade_template",
   });
-  
+
   // Hopper Upgrade
   event.shaped("storagedrawers:hopper_upgrade", ["P", "C", "T"], {
     P: "gtceu:tin_large_item_pipe",
@@ -120,8 +124,12 @@ ServerEvents.recipes((event) => {
   });
 
   // Conversion recipes
-  event.shapeless("storagedrawers:remote_group_upgrade", ["storagedrawers:remote_upgrade"]);
-  event.shapeless("storagedrawers:remote_upgrade", ["storagedrawers:remote_group_upgrade"]);
+  event.shapeless("storagedrawers:remote_group_upgrade", [
+    "storagedrawers:remote_upgrade",
+  ]);
+  event.shapeless("storagedrawers:remote_upgrade", [
+    "storagedrawers:remote_group_upgrade",
+  ]);
 
   // Drawer Key
   event.shaped("storagedrawers:drawer_key", [" BP", "TPP", "Gs "], {
@@ -135,18 +143,18 @@ ServerEvents.recipes((event) => {
   // Keyring
   event.shaped("storagedrawers:keyring", ["HR"], {
     H: "#c:tools/hammers",
-    R: "#c:rings/iron"
+    R: "#c:rings/iron",
   });
 
   // Drawer Puller
   event.shaped("storagedrawers:drawer_puller", ["RH"], {
     H: "#c:tools/hammers",
-    R: "#c:rods/long/iron"
+    R: "#c:rods/long/iron",
   });
 
   // Framing Table
   event.shaped("storagedrawers:framing_table", ["FFF", "FSF"], {
     F: "#storagedrawers:trim",
-    S: "#c:tools/saws"
+    S: "#c:tools/saws",
   });
 });

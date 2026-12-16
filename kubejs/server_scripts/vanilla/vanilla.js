@@ -82,7 +82,7 @@ ServerEvents.recipes((event) => {
       "#c:dusts/sugar",
       "#c:dusts/stone",
       "#c:dusts/lead",
-    ]
+    ],
   );
   event.shapeless(
     'minecraft:potion[potion_contents={potion:"minecraft:long_fire_resistance"}]',
@@ -92,17 +92,13 @@ ServerEvents.recipes((event) => {
       "#c:dusts/sugar",
       "#c:dusts/stone",
       "#c:dusts/lead",
-    ]
+    ],
   );
 
   // XP
   greg
     .large_chemical_reactor("gtceu:bottle_o_enchanting")
-    .itemInputs(
-      "glass_bottle",
-      "#c:tiny_dusts/gold",
-      "#c:tiny_dusts/sugar"
-    )
+    .itemInputs("glass_bottle", "#c:tiny_dusts/gold", "#c:tiny_dusts/sugar")
     .inputFluids("water 100")
     .itemOutputs("experience_bottle")
     .duration(20)
@@ -125,10 +121,14 @@ ServerEvents.recipes((event) => {
     .duration(150)
     .EUt(100);
 
-  event.shaped(Item.of('minecraft:enchanted_book').enchant('minecraft:silk_touch', 1), ["RWR", "WBW", "RmR"], {
-    R: "#c:plates/rubber",
-    W: "#minecraft:wool",
-    B: "minecraft:book",
-    m: "#c:tools/mallets"
-  });
+  event.shaped(
+    Item.of("minecraft:enchanted_book").enchant("minecraft:silk_touch", 1),
+    ["RWR", "WBW", "RmR"],
+    {
+      R: "#c:plates/rubber",
+      W: "#minecraft:wool",
+      B: "minecraft:book",
+      m: "#c:tools/mallets",
+    },
+  );
 });

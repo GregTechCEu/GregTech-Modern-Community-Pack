@@ -10,7 +10,7 @@ LootJS.modifiers((event) => {
   event
     .addEntityModifier("minecraft:zombified_piglin")
     .removeLoot("minecraft:gold_nugget");
-    
+
   event
     .addEntityModifier("minecraft:iron_golem")
     .removeLoot("minecraft:iron_ingot");

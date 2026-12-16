@@ -26,7 +26,7 @@ ServerEvents.recipes((event) => {
     ["minecraft:nether_wart", "minecraft:nether_wart", 12],
     ["minecraft:bamboo", "minecraft:bamboo", 16],
   ];
-  
+
   trees.forEach((woodType) => {
     greg
       .greenhouse(woodType[0])
@@ -45,7 +45,7 @@ ServerEvents.recipes((event) => {
       .itemOutputs(
         `64x ${woodType[1]}`,
         `64x ${woodType[1]}`,
-        `12x ${woodType[0]}`
+        `12x ${woodType[0]}`,
       )
       .duration(900)
       .EUt(60)
@@ -78,7 +78,7 @@ ServerEvents.recipes((event) => {
     .itemOutputs(
       "16x gtceu:rubber_log",
       "3x gtceu:rubber_sapling",
-      "4x gtceu:sticky_resin"
+      "4x gtceu:sticky_resin",
     )
     .duration(1200)
     .EUt(40)
@@ -91,7 +91,7 @@ ServerEvents.recipes((event) => {
     .itemOutputs(
       "32x gtceu:rubber_log",
       "6x gtceu:rubber_sapling",
-      "8x gtceu:sticky_resin"
+      "8x gtceu:sticky_resin",
     )
     .duration(900)
     .EUt(60)

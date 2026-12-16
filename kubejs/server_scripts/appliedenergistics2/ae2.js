@@ -122,7 +122,7 @@ ServerEvents.recipes((event) => {
   });
 
   // Controller
-  event.remove({ id: "ae2:network/blocks/controller"});
+  event.remove({ id: "ae2:network/blocks/controller" });
   event.shaped("ae2:controller", ["PFP", "CMC", "PFP"], {
     P: "#c:plates/aluminium",
     F: "#c:plates/fluix",
@@ -211,7 +211,6 @@ ServerEvents.recipes((event) => {
   //   .duration(100)
   //   .EUt(8320);
 
-
   // Crafting Monitor
   event.remove({ id: "ae2:network/crafting/cpu_crafting_monitor" });
   greg
@@ -267,7 +266,7 @@ ServerEvents.recipes((event) => {
     .itemInputs(
       "#c:dusts/nether_quartz",
       "#c:dusts/certus_quartz",
-      "#c:dusts/redstone"
+      "#c:dusts/redstone",
     )
     .itemOutputs("3x gtceu:fluix_dust")
     .duration(200)
@@ -376,7 +375,7 @@ ServerEvents.recipes((event) => {
     .EUt(24);
 
   // Fluix Plate
-    const fluix_material = GTRegistries.MATERIALS.get("gtceu:fluix");
+  const fluix_material = GTRegistries.MATERIALS.get("gtceu:fluix");
   greg
     .compressor("gtceu:fluix_plate_to_dust")
     .itemInputs("#c:dusts/fluix")
@@ -399,7 +398,7 @@ ServerEvents.recipes((event) => {
       "ae2:printed_silicon",
       "#gtceu:circuits/lv",
       "#gtceu:resistors",
-      "2x #c:fine_wires/tin"
+      "2x #c:fine_wires/tin",
     )
     .itemOutputs("4x ae2:logic_processor")
     .duration(200)
@@ -413,7 +412,7 @@ ServerEvents.recipes((event) => {
       "ae2:printed_silicon",
       "#gtceu:circuits/lv",
       "#gtceu:resistors",
-      "2x #c:fine_wires/tin"
+      "2x #c:fine_wires/tin",
     )
     .itemOutputs("4x ae2:engineering_processor")
     .duration(200)
@@ -427,7 +426,7 @@ ServerEvents.recipes((event) => {
       "ae2:printed_silicon",
       "#gtceu:circuits/lv",
       "#gtceu:resistors",
-      "2x #c:fine_wires/tin"
+      "2x #c:fine_wires/tin",
     )
     .itemOutputs("4x ae2:calculation_processor")
     .duration(200)

@@ -6,7 +6,7 @@ ServerEvents.recipes((event) => {
       .canner(`gtceu:${componentSize}_storage_cell`)
       .itemInputs(
         "ae2:item_cell_housing",
-        `ae2:cell_component_${componentSize}`
+        `ae2:cell_component_${componentSize}`,
       )
       .itemOutputs(`ae2:item_storage_cell_${componentSize}`)
       .duration(100)
@@ -16,7 +16,7 @@ ServerEvents.recipes((event) => {
       .canner(`gtceu:${componentSize}_fluid_storage_cell`)
       .itemInputs(
         "ae2:fluid_cell_housing",
-        `ae2:cell_component_${componentSize}`
+        `ae2:cell_component_${componentSize}`,
       )
       .itemOutputs(`ae2:fluid_storage_cell_${componentSize}`)
       .duration(100)

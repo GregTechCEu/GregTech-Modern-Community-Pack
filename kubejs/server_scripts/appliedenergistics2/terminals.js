@@ -11,8 +11,14 @@ ServerEvents.recipes((event) => {
     K: "ae2:fluix_glass_cable",
     L: "gtceu:lapotron_crystal",
   });
-  greg.assembler("gtceu:wireless_terminal")
-    .itemInputs("ae2:wireless_receiver", "ae2:terminal", "2x #gtceu:circuits/hv", "2x ae2:fluix_glass_cable")
+  greg
+    .assembler("gtceu:wireless_terminal")
+    .itemInputs(
+      "ae2:wireless_receiver",
+      "ae2:terminal",
+      "2x #gtceu:circuits/hv",
+      "2x ae2:fluix_glass_cable",
+    )
     .itemOutputs("ae2:wireless_terminal")
     .duration(5 * 20)
     .EUt(GTValues.VA[GTValues.HV]);
@@ -26,8 +32,13 @@ ServerEvents.recipes((event) => {
     C: "crafting_table",
     K: "ae2:fluix_glass_cable",
   });
-  greg.assembler("gtceu:wireless_crafting_terminal")
-    .itemInputs("ae2:wireless_terminal", "minecraft:crafting_table", "ae2:fluix_glass_cable")
+  greg
+    .assembler("gtceu:wireless_crafting_terminal")
+    .itemInputs(
+      "ae2:wireless_terminal",
+      "minecraft:crafting_table",
+      "ae2:fluix_glass_cable",
+    )
     .itemOutputs("ae2:wireless_crafting_terminal")
     .duration(10 * 20)
     .EUt(GTValues.VA[GTValues.HV]);
@@ -90,8 +101,13 @@ ServerEvents.recipes((event) => {
     P: "ae2:semi_dark_monitor",
     d: "#c:tools/screwdrivers",
   });
-  greg.assembler("gtceu:ae2_terminal")
-    .itemInputs("ae2:calculation_processor", "ae2:logic_processor", "ae2:semi_dark_monitor")
+  greg
+    .assembler("gtceu:ae2_terminal")
+    .itemInputs(
+      "ae2:calculation_processor",
+      "ae2:logic_processor",
+      "ae2:semi_dark_monitor",
+    )
     .itemOutputs("ae2:terminal")
     .duration(5 * 20)
     .EUt(GTValues.VA[GTValues.LV]);
@@ -104,8 +120,13 @@ ServerEvents.recipes((event) => {
     C: "ae2:calculation_processor",
     d: "#c:tools/screwdrivers",
   });
-  greg.assembler("gtceu:ae2_crafting_terminal")
-    .itemInputs("ae2:terminal", "minecraft:crafting_table", "ae2:calculation_processor")
+  greg
+    .assembler("gtceu:ae2_crafting_terminal")
+    .itemInputs(
+      "ae2:terminal",
+      "minecraft:crafting_table",
+      "ae2:calculation_processor",
+    )
     .itemOutputs("ae2:crafting_terminal")
     .duration(10 * 20)
     .EUt(GTValues.VA[GTValues.LV]);
@@ -118,8 +139,13 @@ ServerEvents.recipes((event) => {
     C: "ae2:engineering_processor",
     d: "#c:tools/screwdrivers",
   });
-  greg.assembler("gtceu:ae2_pattern_terminal")
-    .itemInputs("ae2:terminal", "ae2:blank_pattern", "ae2:engineering_processor")
+  greg
+    .assembler("gtceu:ae2_pattern_terminal")
+    .itemInputs(
+      "ae2:terminal",
+      "ae2:blank_pattern",
+      "ae2:engineering_processor",
+    )
     .itemOutputs("ae2:pattern_encoding_terminal")
     .duration(10 * 20)
     .EUt(GTValues.VA[GTValues.LV]);
@@ -132,8 +158,13 @@ ServerEvents.recipes((event) => {
     C: "ae2:fluix_glass_cable",
     d: "#c:tools/screwdrivers",
   });
-  greg.assembler("gtceu:pattern_access_terminal")
-    .itemInputs("ae2:terminal", "gtceu:polyvinyl_chloride_plate", "ae2:fluix_glass_cable")
+  greg
+    .assembler("gtceu:pattern_access_terminal")
+    .itemInputs(
+      "ae2:terminal",
+      "gtceu:polyvinyl_chloride_plate",
+      "ae2:fluix_glass_cable",
+    )
     .itemOutputs("ae2:pattern_access_terminal")
     .duration(10 * 20)
     .EUt(GTValues.VA[GTValues.LV]);
@@ -148,8 +179,8 @@ ServerEvents.recipes((event) => {
 
   // Stonecut p2p tunnels, attunement sucks
   // Written by MatthiasMann
-  const p2p = ["redstone", "item", "fluid", "fe", "light"]
-  p2p.forEach(type => {
-    event.stonecutting("ae2:" + type + "_p2p_tunnel", "ae2:me_p2p_tunnel")
+  const p2p = ["redstone", "item", "fluid", "fe", "light"];
+  p2p.forEach((type) => {
+    event.stonecutting("ae2:" + type + "_p2p_tunnel", "ae2:me_p2p_tunnel");
   });
 });

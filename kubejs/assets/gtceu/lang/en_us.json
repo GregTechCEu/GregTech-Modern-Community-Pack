@@ -1,8 +1,8 @@
 {
-  "block.gtceu.greenhouse":"Greenhouse", 
-  "gtceu.greenhouse":"Greenhouse",
-  "block.gtceu.construction_core":"Construction Core", 
-  "gtceu.construction_core":"Construction Core",
+  "block.gtceu.greenhouse": "Greenhouse",
+  "gtceu.greenhouse": "Greenhouse",
+  "block.gtceu.construction_core": "Construction Core",
+  "gtceu.construction_core": "Construction Core",
 
-  "material.gtceu.fluix":"Fluix"
+  "material.gtceu.fluix": "Fluix"
 }

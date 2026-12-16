@@ -12,7 +12,7 @@ ServerEvents.recipes((event) => {
       "#c:plates/wood",
       "2x minecraft:leather",
       "2x #c:bolts/iron",
-      "2x minecraft:string"
+      "2x minecraft:string",
     )
     .itemOutputs("sophisticatedbackpacks:upgrade_base")
     .duration(100)
@@ -49,7 +49,7 @@ ServerEvents.recipes((event) => {
     .assembler("advanced_filter_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:filter_upgrade",
-      "gtceu:item_tag_filter"
+      "gtceu:item_tag_filter",
     )
     .itemOutputs("sophisticatedbackpacks:advanced_filter_upgrade")
     .duration(50)
@@ -58,10 +58,7 @@ ServerEvents.recipes((event) => {
   event.remove({ id: "sophisticatedbackpacks:magnet_upgrade" });
   event.recipes.gtceu
     .assembler("magnet_upgrade")
-    .itemInputs(
-      "sophisticatedbackpacks:upgrade_base",
-      'gtceu:lv_item_magnet'
-    )
+    .itemInputs("sophisticatedbackpacks:upgrade_base", "gtceu:lv_item_magnet")
     .itemOutputs("sophisticatedbackpacks:magnet_upgrade")
     .duration(50)
     .EUt(16);
@@ -71,10 +68,7 @@ ServerEvents.recipes((event) => {
   });
   event.recipes.gtceu
     .assembler("advanced_magnet_upgrade")
-    .itemInputs(
-      "sophisticatedbackpacks:magnet_upgrade",
-      'gtceu:hv_item_magnet'
-    )
+    .itemInputs("sophisticatedbackpacks:magnet_upgrade", "gtceu:hv_item_magnet")
     .itemOutputs("sophisticatedbackpacks:advanced_magnet_upgrade")
     .duration(50)
     .EUt(16);
@@ -82,11 +76,7 @@ ServerEvents.recipes((event) => {
   event.remove({ id: "sophisticatedbackpacks:feeding_upgrade" });
   event.recipes.gtceu
     .assembler("feeding_upgrade")
-    .itemInputs(
-      "sophisticatedbackpacks:upgrade_base",
-      "#c:meat",
-      "#c:crops"
-    )
+    .itemInputs("sophisticatedbackpacks:upgrade_base", "#c:meat", "#c:crops")
     .itemOutputs("sophisticatedbackpacks:feeding_upgrade")
     .duration(50)
     .EUt(16);
@@ -95,7 +85,7 @@ ServerEvents.recipes((event) => {
     .assembler("advanced_feeding_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:feeding_upgrade",
-      "enchanted_golden_apple"
+      "enchanted_golden_apple",
     )
     .itemOutputs("sophisticatedbackpacks:advanced_feeding_upgrade")
     .duration(50)
@@ -107,7 +97,7 @@ ServerEvents.recipes((event) => {
     .assembler("compacting_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:upgrade_base",
-      "2x gtceu:lv_electric_piston"
+      "2x gtceu:lv_electric_piston",
     )
     .itemOutputs("sophisticatedbackpacks:compacting_upgrade")
     .duration(50)
@@ -118,7 +108,7 @@ ServerEvents.recipes((event) => {
     .assembler("void_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:upgrade_base",
-      "gtceu:item_voiding_cover"
+      "gtceu:item_voiding_cover",
     )
     .itemOutputs("sophisticatedbackpacks:void_upgrade")
     .duration(50)
@@ -128,7 +118,7 @@ ServerEvents.recipes((event) => {
     .assembler("advanced_void_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:void_upgrade",
-      "gtceu:advanced_item_voiding_cover"
+      "gtceu:advanced_item_voiding_cover",
     )
     .itemOutputs("sophisticatedbackpacks:advanced_void_upgrade")
     .duration(50)
@@ -187,7 +177,7 @@ ServerEvents.recipes((event) => {
     .itemInputs(
       "sophisticatedbackpacks:upgrade_base",
       "#c:dense_plates/tungsten_steel",
-      "2x nether_star"
+      "2x nether_star",
     )
     .itemOutputs("sophisticatedbackpacks:everlasting_upgrade")
     .duration(50)
@@ -209,7 +199,7 @@ ServerEvents.recipes((event) => {
     .assembler("auto_smelting_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:smelting_upgrade",
-      "gtceu:lv_conveyor_module"
+      "gtceu:lv_conveyor_module",
     )
     .itemOutputs("sophisticatedbackpacks:auto_smelting_upgrade")
     .duration(50)
@@ -237,7 +227,7 @@ ServerEvents.recipes((event) => {
     .assembler("auto_smoking_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:smoking_upgrade",
-      "gtceu:lv_conveyor_module"
+      "gtceu:lv_conveyor_module",
     )
     .itemOutputs("sophisticatedbackpacks:auto_smoking_upgrade")
     .duration(50)
@@ -265,7 +255,7 @@ ServerEvents.recipes((event) => {
     .assembler("auto_blasting_upgrade")
     .itemInputs(
       "sophisticatedbackpacks:blasting_upgrade",
-      "gtceu:lv_conveyor_module"
+      "gtceu:lv_conveyor_module",
     )
     .itemOutputs("sophisticatedbackpacks:auto_blasting_upgrade")
     .duration(50)
@@ -299,7 +289,9 @@ ServerEvents.recipes((event) => {
     .duration(50)
     .EUt(16);
   event.remove({ id: "sophisticatedbackpacks:stack_upgrade_tier_1" });
-  event.remove({ id: "sophisticatedbackpacks:stack_upgrade_tier_1_from_starter" });
+  event.remove({
+    id: "sophisticatedbackpacks:stack_upgrade_tier_1_from_starter",
+  });
   event.recipes.gtceu
     .assembler("stack_upgrade_tier_1")
     .itemInputs("sophisticatedbackpacks:upgrade_base", "gtceu:mv_super_chest")
@@ -311,7 +303,7 @@ ServerEvents.recipes((event) => {
     .assembler("stack_upgrade_tier_2")
     .itemInputs(
       "sophisticatedbackpacks:stack_upgrade_tier_1",
-      "gtceu:hv_super_chest"
+      "gtceu:hv_super_chest",
     )
     .itemOutputs("sophisticatedbackpacks:stack_upgrade_tier_2")
     .duration(50)
@@ -321,7 +313,7 @@ ServerEvents.recipes((event) => {
     .assembler("stack_upgrade_tier_3")
     .itemInputs(
       "sophisticatedbackpacks:stack_upgrade_tier_2",
-      "gtceu:ev_super_chest"
+      "gtceu:ev_super_chest",
     )
     .itemOutputs("sophisticatedbackpacks:stack_upgrade_tier_3")
     .duration(50)
@@ -331,7 +323,7 @@ ServerEvents.recipes((event) => {
     .assembler("stack_upgrade_tier_4")
     .itemInputs(
       "sophisticatedbackpacks:stack_upgrade_tier_3",
-      "gtceu:iv_quantum_chest"
+      "gtceu:iv_quantum_chest",
     )
     .itemOutputs("sophisticatedbackpacks:stack_upgrade_tier_4")
     .duration(50)
@@ -352,7 +344,7 @@ ServerEvents.recipes((event) => {
       "sophisticatedbackpacks:upgrade_base",
       "#c:tools/wrenches",
       "#c:tools/hammers",
-      "#c:tools/screwdrivers"
+      "#c:tools/screwdrivers",
     )
     .itemOutputs("sophisticatedbackpacks:tool_swapper_upgrade")
     .duration(50)
@@ -364,7 +356,7 @@ ServerEvents.recipes((event) => {
       "sophisticatedbackpacks:tool_swapper_upgrade",
       "#c:tools/files",
       "#c:tools/wire_cutters",
-      "#c:tools/mortars"
+      "#c:tools/mortars",
     )
     .itemOutputs("sophisticatedbackpacks:advanced_tool_swapper_upgrade")
     .duration(50)

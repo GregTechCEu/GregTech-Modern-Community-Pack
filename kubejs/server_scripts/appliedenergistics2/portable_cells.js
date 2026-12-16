@@ -1,7 +1,8 @@
 ServerEvents.recipes((event) => {
   // Portable Cells
   event.remove({ id: "ae2:tools/portable_item_cell_1k" });
-    event.shaped("ae2:portable_item_cell_1k[ae2:stored_energy=20000.0d]",
+  event.shaped(
+    "ae2:portable_item_cell_1k[ae2:stored_energy=20000.0d]",
     ["BGB", "CHC", "PWP"],
     {
       B: "#c:bolts/red_alloy",
@@ -10,7 +11,7 @@ ServerEvents.recipes((event) => {
       H: "#c:chests/wooden",
       P: "#c:plates/wrought_iron",
       W: "gtceu:red_alloy_single_cable",
-    }
+    },
   );
   event.remove({ id: "ae2:tools/portable_item_cell_4k" });
   event.shaped("ae2:portable_item_cell_4k", ["BGB", "CHC", "PWP"], {
