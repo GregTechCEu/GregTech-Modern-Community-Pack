@@ -1,4 +1,9 @@
 GTCEuStartupEvents.registry("gtceu:machine", (event) => {
+  // Import Predicates explicitly to stop it attempting to use LootJS's Predicates
+  const $MultiPredicates = Java.loadClass(
+    "com.gregtechceu.gtceu.api.multiblock.Predicates",
+  );
+
   event
     .create("construction_core", "multiblock")
     .rotationState(RotationState.NON_Y_AXIS)
@@ -17,14 +22,14 @@ GTCEuStartupEvents.registry("gtceu:machine", (event) => {
         .slice("BBB", "GGG", "BBB")
         .slice("BBB", "GCG", "BBB")
         .slice("BEB", "GGG", "BBB")
-        .where("E", Predicates.controller(definition))
-        .where("C", Predicates.blocks("gtceu:steel_gearbox"))
-        .where("G", Predicates.blocks("gtceu:tempered_glass"))
+        .where("E", $MultiPredicates.controller(definition))
+        .where("C", $MultiPredicates.blocks("gtceu:steel_gearbox"))
+        .where("G", $MultiPredicates.blocks("gtceu:tempered_glass"))
         .where(
           "B",
-          Predicates.blocks("gtceu:lv_machine_casing")
+          $MultiPredicates.blocks("gtceu:lv_machine_casing")
             .setMinGlobalLimited(5)
-            .or(Predicates.autoAbilities(definition.getRecipeTypes())),
+            .or($MultiPredicates.autoAbilities(definition.getRecipeTypes())),
         )
         .build(),
     )
