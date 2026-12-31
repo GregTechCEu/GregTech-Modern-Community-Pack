@@ -1,8 +1,8 @@
 name = "gregtechceu-modern"
-filename = "gtceu-1.21.1-8.0.0-20260904.084923-80.jar"
+filename = "gtceu-1.21.1-8.0.0-20261231.071629-177.jar"
 side = "both"
 
 [download]
-url = "https://maven.gtceu.com/com/gregtechceu/gtceu/gtceu-1.21.1/8.0.0-SNAPSHOT/gtceu-1.21.1-8.0.0-20260904.084923-80.jar"
+url = "https://maven.gtceu.com/com/gregtechceu/gtceu/gtceu-1.21.1/8.0.0-SNAPSHOT/gtceu-1.21.1-8.0.0-20261231.071629-177.jar"
 hash-format = "sha256"
-hash = "f619d34726478e2bd3f30a3ba85742e5fa45eccfa4fdce0e0869d30c4e8c5a29"
+hash = "b5e7667ad73495ccfa853da6c8522a6571f9ee7a29e794be8109801541ad5705"

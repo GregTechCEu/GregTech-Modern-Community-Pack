@@ -319,7 +319,7 @@ ServerEvents.recipes((event) => {
   greg
     .extruder("gtceu:cable_anchor")
     .itemInputs("#c:plates/steel")
-    .notConsumableItem("gtceu:bolt_extruder_mold")
+    .notConsumableItem("gtceu:wire_extruder_mold")
     .itemOutputs("8x ae2:cable_anchor")
     .duration(20)
     .EUt(16);

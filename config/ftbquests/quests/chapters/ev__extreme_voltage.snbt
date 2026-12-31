@@ -1219,7 +1219,7 @@
 				"124B32A0583A636A"
 			]
 			icon: {
-				id: "gtceu:advanced_nanomuscle_chestplate"
+				id: "gtceu:nano_fiber_chestplate"
 			}
 			id: "2423918C4C6A18A5"
 			min_required_dependencies: 1
@@ -1227,7 +1227,7 @@
 			size: 0.66d
 			tasks: [{
 				id: "3D2600C788928F76"
-				item: { count: 1, id: "gtceu:advanced_nanomuscle_chestplate" }
+				item: { count: 1, id: "gtceu:nano_fiber_chestplate" }
 				type: "item"
 			}]
 			x: 3.2346938775510097d

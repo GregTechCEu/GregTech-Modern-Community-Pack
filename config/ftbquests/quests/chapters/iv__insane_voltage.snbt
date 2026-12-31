@@ -694,7 +694,7 @@
 		{
 			dependencies: ["52D952ADBEB67454"]
 			icon: {
-				id: "gtceu:quarktech_chestplate"
+				id: "gtceu:quark_matter_chestplate"
 			}
 			id: "2EFC07A4615B8B12"
 			shape: "rsquare"
@@ -702,22 +702,22 @@
 			tasks: [
 				{
 					id: "350AC6FA06CC04AC"
-					item: { count: 1, id: "gtceu:quarktech_helmet" }
+					item: { count: 1, id: "gtceu:quark_matter_helmet" }
 					type: "item"
 				}
 				{
 					id: "19D648FBB2D2332B"
-					item: { count: 1, id: "gtceu:quarktech_chestplate" }
+					item: { count: 1, id: "gtceu:quark_matter_chestplate" }
 					type: "item"
 				}
 				{
 					id: "140838049DC2105A"
-					item: { count: 1, id: "gtceu:quarktech_leggings" }
+					item: { count: 1, id: "gtceu:quark_matter_leggings" }
 					type: "item"
 				}
 				{
 					id: "31D91C3755CF96AE"
-					item: { count: 1, id: "gtceu:quarktech_boots" }
+					item: { count: 1, id: "gtceu:quark_matter_boots" }
 					type: "item"
 				}
 			]

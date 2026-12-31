@@ -674,14 +674,14 @@
 		{
 			dependencies: ["0D7C978F9CDF771B"]
 			icon: {
-				id: "gtceu:advanced_quarktech_chestplate"
+				id: "gtceu:quark_matter_chestplate"
 			}
 			id: "0A884622985A7417"
 			shape: "rsquare"
 			size: 0.66d
 			tasks: [{
 				id: "23AF5E66858C1950"
-				item: { count: 1, id: "gtceu:advanced_quarktech_chestplate" }
+				item: { count: 1, id: "gtceu:quark_matter_chestplate" }
 				type: "item"
 			}]
 			x: 6.758503401360549d

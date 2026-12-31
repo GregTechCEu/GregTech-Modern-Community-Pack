@@ -1079,16 +1079,22 @@
 				{
 					id: "0E6CAED1ED976D9E"
 					item: {
+						components: {
+							"ftbquests:missing_item": "gtceu:small_gear_extruder_mold"
+						}
 						count: 1
-						id: "gtceu:small_gear_extruder_mold"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
 				{
 					id: "0A0BD551FFBC2E1C"
 					item: {
+						components: {
+							"ftbquests:missing_item": "gtceu:gear_extruder_mold"
+						}
 						count: 1
-						id: "gtceu:gear_extruder_mold"
+						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}
@@ -1456,7 +1462,7 @@
 			size: 0.5d
 			tasks: [{
 				id: "022324F9630960C6"
-				item: { count: 1, id: "gtceu:liquid_fuel_jetpack" }
+				item: { components: { "ftbquests:missing_item": "gtceu:liquid_fuel_jetpack" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -3.37d
@@ -1469,7 +1475,7 @@
 			size: 0.5d
 			tasks: [{
 				id: "1940421A45E45E25"
-				item: { count: 1, id: "gtceu:electric_jetpack" }
+				item: { components: { "ftbquests:missing_item": "gtceu:electric_jetpack" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 1.7784863945578095d

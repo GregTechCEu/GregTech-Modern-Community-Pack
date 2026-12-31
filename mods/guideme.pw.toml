@@ -1,13 +1,13 @@
 name = "GuideME"
-filename = "guideme-21.1.17.jar"
+filename = "guideme-21.1.22.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "060e374f578db694a0b8f3ad409bd424cae86359"
+hash = "eb2f531c91566a0f119b4b3a3acd927b48b6b27e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8420861
+file-id = 9366366
 project-id = 1173950

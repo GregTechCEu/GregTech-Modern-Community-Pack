@@ -24,23 +24,17 @@ GTCEuStartupEvents.registry("gtceu:machine", (event) => {
         .slice("BBBBB", "BDDDB", "B###B", "BGGGB")
         .slice("BBBBB", "BDDDB", "B###B", "BGGGB")
         .slice("0BBB0", "0BEB0", "0BBB0", "0BBB0")
-        .where(
-          "E",
-          $MultiPredicates.controller(
-            $MultiPredicates.blocks(definition.get()),
-          ),
-        )
-        .where("D", $MultiPredicates.blocks("minecraft:dirt"))
-        .where("G", $MultiPredicates.blocks("gtceu:tempered_glass"))
+        .where("E", Predicates.controller(definition))
+        .where("D", Predicates.blocks("minecraft:dirt"))
+        .where("G", Predicates.blocks("gtceu:tempered_glass"))
         .where(
           "B",
-          $MultiPredicates
-            .blocks("gtceu:ulv_machine_casing")
+          Predicates.blocks("gtceu:ulv_machine_casing")
             .setMinGlobalLimited(5)
-            .or($MultiPredicates.autoAbilities(definition.getRecipeTypes())),
+            .or(Predicates.autoAbilities(definition.getRecipeTypes())),
         )
-        .where("#", $MultiPredicates.air())
-        .where("0", $MultiPredicates.any())
+        .where("#", Predicates.air())
+        .where("0", Predicates.any())
         .build(),
     )
     .workableCasingModel(

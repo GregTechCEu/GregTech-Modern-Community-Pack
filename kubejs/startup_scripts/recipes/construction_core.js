@@ -1,6 +1,6 @@
-GTCEuStartupEvents.registry("gtceu:recipe_type", (event) => {
+GTCEuStartupEvents.registry("minecraft:recipe_type", (event) => {
   event
-    .create("construction_core")
+    .create("construction_core", "machine")
     .category("test")
     .setEUIO("in")
     .setMaxIOSize(2, 1, 1, 0)

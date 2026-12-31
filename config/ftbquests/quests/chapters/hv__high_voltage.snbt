@@ -933,7 +933,7 @@
 		{
 			dependencies: ["55552589C581EE9E"]
 			icon: {
-				id: "gtceu:nanomuscle_helmet"
+				id: "gtceu:nano_fiber_helmet"
 			}
 			id: "22D83509D938F039"
 			shape: "rsquare"
@@ -941,22 +941,22 @@
 			tasks: [
 				{
 					id: "4A1CB3F3A4EE6F55"
-					item: { count: 1, id: "gtceu:nanomuscle_helmet" }
+					item: { count: 1, id: "gtceu:nano_fiber_helmet" }
 					type: "item"
 				}
 				{
 					id: "30E0D77F8DE14CA8"
-					item: { count: 1, id: "gtceu:nanomuscle_chestplate" }
+					item: { count: 1, id: "gtceu:nano_fiber_chestplate" }
 					type: "item"
 				}
 				{
 					id: "1736BEDC1575A0F1"
-					item: { count: 1, id: "gtceu:nanomuscle_leggings" }
+					item: { count: 1, id: "gtceu:nano_fiber_leggings" }
 					type: "item"
 				}
 				{
 					id: "3C881071A41EC114"
-					item: { count: 1, id: "gtceu:nanomuscle_boots" }
+					item: { count: 1, id: "gtceu:nano_fiber_boots" }
 					type: "item"
 				}
 			]

@@ -1,13 +1,13 @@
 name = "Torchmaster"
-filename = "torchmaster-neoforge-1.21.1-21.1.11.jar"
+filename = "torchmaster-neoforge-1.21.1-21.1.13.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3d285841584fc0c36db4d3f8b5b05667c116ef6f"
+hash = "b139713195dc65bbe66dcdbde87a0d84aa407b5a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8798296
+file-id = 8949981
 project-id = 254268

@@ -1,15 +1,17 @@
 const $AEItems = Java.loadClass("appeng.core.definitions.AEItems");
-const $AEBlocks = Java.loadClass("appeng.core.definitions.AEBlocks");
-const setIgnoredItem =
-  "setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])";
+const $DeferredBlock = Java.loadClass(
+  "net.neoforged.neoforge.registries.DeferredBlock",
+);
 
 GTCEuStartupEvents.materialModification((event) => {
   const fluix_material = GTRegistries.MATERIALS.get("gtceu:fluix");
-  TagPrefix.gem[setIgnoredItem](fluix_material, () => $AEItems.FLUIX_CRYSTAL);
+  TagPrefix.gem.setIgnored(fluix_material, $AEItems.FLUIX_CRYSTAL.holder());
   TagPrefix.gemFlawless.setIgnored(fluix_material);
   TagPrefix.gemExquisite.setIgnored(fluix_material);
   TagPrefix.block.modifyMaterialAmount(fluix_material, 4);
-  TagPrefix.block[setIgnoredItem](fluix_material, () =>
-    $AEBlocks.FLUIX_BLOCK.asItem(),
+  // This is a hack as we cannot access the deferred holder AE uses internally
+  TagPrefix.block.setIgnoredBlock(
+    fluix_material,
+    $DeferredBlock.createBlock("ae2:fluix_block"),
   );
 });

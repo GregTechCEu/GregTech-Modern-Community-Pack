@@ -1,13 +1,13 @@
 name = "FindMe"
-filename = "findme-3.3.4-neoforge.jar"
+filename = "findme-3.3.5-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "03c82a2fd81f70bddf0da087ccfb27196c631481"
+hash = "c86c425c1834ef89ff18adda99367865476ecadb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7069312
+file-id = 9617696
 project-id = 291936

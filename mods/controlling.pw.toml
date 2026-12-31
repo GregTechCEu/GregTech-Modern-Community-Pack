@@ -1,13 +1,13 @@
 name = "Controlling"
-filename = "Controlling-neoforge-1.21.1-19.0.5.jar"
+filename = "Controlling-neoforge-1.21.1-19.0.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8a34424fc1428778be2fdbfa4da67b21b70bcbfe"
+hash = "64b06920d5af018ae39f95fb32543e25f620e093"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6368976
+file-id = 9874881
 project-id = 250398

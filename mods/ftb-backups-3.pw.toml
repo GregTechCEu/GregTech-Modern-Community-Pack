@@ -1,13 +1,13 @@
 name = "FTB Backups 3"
-filename = "ftb-backups-3-21.1.5.jar"
+filename = "ftb-backups-3-21.1.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c375dd0e4c673b39297c09211f4bf225bf1141ba"
+hash = "9bf8f981da4798a2d10cae96242d3aa61dbd6635"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8078605
+file-id = 10380295
 project-id = 1294188
